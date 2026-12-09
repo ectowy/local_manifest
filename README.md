@@ -45,5 +45,6 @@ repo sync -c
 - Nothing Community
 - MediaTek
 - Original repository contributors
+- Anshuman X
 
 Maintained by ectowyy.
