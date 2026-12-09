@@ -5,7 +5,7 @@
     <!-- ANSHUMAN X LOCAL MANIFEST              -->
     <!-- Device: CMF Phone 1                    -->
     <!-- Codename: Tetris                       -->
-    <!-- Maintainer: Anshuman X                 -->
+    <!-- Maintainer: Ectowyy                    -->
     <!-- ====================================== -->
 
     <remote
@@ -14,7 +14,7 @@
 
     <!-- DEVICE TREE -->
     <project
-        name="anshumanahirwar/android_device_nothing_Tetris"
+        name="ectowy/android_device_nothing_Tetris"
         path="device/nothing/Tetris"
         remote="github"
         revision="lineage-24.0" />
@@ -31,69 +31,58 @@
         remote="aosp"
         clone-depth="1" />
 
-    <remote
-        name="tetris-kernel-github"
-        fetch="https://github.com/" />
-
     <!-- NOTHING MT6878 KERNEL SOURCE -->
     <project
-        name="anshumanahirwar/android_kernel_6.1_nothing_mt6878"
+        name="lufrz/android_kernel_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878"
-        revision="lineage-24.0"
-        remote="tetris-kernel-github" />
+        revision="lineage-24.0-tetris"
+        remote="github" />
 
     <!-- MT6878 DEVICE MODULES -->
     <project
-        name="anshumanahirwar/android_kernel_device_modules_6.1_nothing_mt6878"
+        name="lufrz/android_kernel_device_modules_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
-        revision="lineage-24.0"
-        remote="tetris-kernel-github" />
+        revision="lineage-24.0-tetris"
+        remote="github" />
 
     <!-- MT6878 KERNEL MODULES -->
     <project
-        name="anshumanahirwar/android_kernel_modules_nothing_mt6878"
+        name="lufrz/android_kernel_modules_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
-        revision="lineage-24.0"
-        remote="tetris-kernel-github" />
+        revision="lineage-24.0-tetris"
+        remote="github" />
 
     <!-- MEDIATEK HARDWARE -->
     <project
-        name="anshumanahirwar/android_hardware_mediatek"
+        name="lufrz/android_hardware_mediatek"
         path="hardware/mediatek"
         remote="github"
         revision="lineage-24.0" />
 
     <!-- DOLBY -->
     <project
-        name="anshumanahirwar/hardware_dolby"
+        name="samakshkambxj/hardware_dolby"
         path="hardware/dolby"
         remote="github"
-        revision="lineage-24.0" />
+        revision="17" />
 
     <!-- VENDOR -->
     <project
-        name="anshumanahirwar/proprietary_vendor_nothing_Tetris"
+        name="lufrz/proprietary_vendor_nothing_Tetris"
         path="vendor/nothing/Tetris"
-        remote="github"
-        revision="lineage-24.0" />
-
-    <!-- BCR -->
-    <project
-        name="anshumanahirwar/vendor_bcr"
-        path="vendor/bcr"
         remote="github"
         revision="lineage-24.0" />
 
     <!-- MEDIATEK SEPOLICY -->
     <project
-        name="anshumanahirwar/android_device_mediatek_sepolicy_vndr"
+        name="LineageOS/android_device_mediatek_sepolicy_vndr"
         path="device/mediatek/sepolicy_vndr"
         remote="github"
         revision="lineage-24.0" />
 
-    <!-- ANSHUMAN X SIGNING KEYS -->
+    <!-- ECTOWYY SIGNING KEYS -->
     <project
-        name="anshumanahirwar/vendor_lineage-priv_keys"
+        name="ectowy/vendor_lineage-priv_keys"
         path="vendor/lineage-priv/keys"
         remote="github"
         revision="main" />
