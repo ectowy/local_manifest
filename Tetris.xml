@@ -73,6 +73,13 @@
         remote="github"
         revision="lineage-24.0" />
 
+    <!-- BCR -->
+    <project
+        name="crdroidandroid/android_vendor_bcr"
+        path="vendor/bcr"
+        remote="github"
+        revision="17.0" />
+
     <!-- MEDIATEK SEPOLICY -->
     <project
         name="LineageOS/android_device_mediatek_sepolicy_vndr"
