@@ -6,7 +6,7 @@ Custom Android ROM local manifest maintained by Anshuman X.
 
 - Device: CMF Phone 1
 - Codename: Tetris
-- Maintainer: Anshuman X
+- Maintainer: ectowyy
 
 ## Included Repositories
 
@@ -23,10 +23,10 @@ Custom Android ROM local manifest maintained by Anshuman X.
 
 ## Signing
 
-Anshuman X signing configuration.
+ectowyy signing configuration.
 
 Repository:
-https://github.com/anshumanahirwar/vendor_lineage-priv_keys
+https://github.com/ectowy/vendor_lineage-priv_keys
 
 Keep production private signing keys secure.
 
@@ -34,7 +34,7 @@ Keep production private signing keys secure.
 
 mkdir -p .repo/local_manifests
 
-curl -L https://raw.githubusercontent.com/anshumanahirwar/local_manifest/main/Tetris.xml \
+curl -L https://raw.githubusercontent.com/ectowy/local_manifest/main/Tetris.xml \
 -o .repo/local_manifests/Tetris.xml
 
 repo sync -c
@@ -46,4 +46,4 @@ repo sync -c
 - MediaTek
 - Original repository contributors
 
-Maintained by Anshuman X.
+Maintained by ectowyy.
