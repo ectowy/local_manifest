@@ -33,6 +33,7 @@ Keep production private signing keys secure.
 ## Usage
 
 mkdir -p .repo/local_manifests
+cd .repo/local_manifests
 touch Tetris.xml
 repo sync -c
 
