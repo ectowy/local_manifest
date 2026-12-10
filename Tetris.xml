@@ -67,7 +67,7 @@
         revision="moto-A17" />
 
      <project
-        name="swiitch-OFF-Lab/packages_apps_Dolby_UI"
+        name="swiitch-OFF-Lab/packages_apps_DolbyUI"
         path="packages/apps/DolbyAtmos"
         remote="github"
         revision="aa" />
