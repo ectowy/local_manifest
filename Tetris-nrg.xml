@@ -78,7 +78,7 @@
     <!-- ECTOWYY SIGNING KEYS -->
     <project
         name="ectowy/vendor_lineage-priv_keys"
-        path="vendor/lineage-priv"
+        path="vendor/lineage-priv/keys"
         revision="main" />
 
 </manifest>
