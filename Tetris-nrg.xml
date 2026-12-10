@@ -53,9 +53,14 @@
 
     <!-- DOLBY -->
     <project
-        name="samakshkambxj/hardware_dolby"
+        name="swiitch-OFF-Lab/hardware_dolby"
         path="hardware/dolby"
-        revision="17" />
+        revision="moto-A17" />
+
+     <project
+        name="swiitch-OFF-Lab/packages_apps_Dolby_UI"
+        path="packages/apps/DolbyAtmos"
+        revision="aa" />
 
     <!-- VENDOR -->
     <project
