@@ -61,10 +61,16 @@
 
     <!-- DOLBY -->
     <project
-        name="samakshkambxj/hardware_dolby"
+        name="swiitch-OFF-Lab/hardware_dolby"
         path="hardware/dolby"
         remote="github"
-        revision="17" />
+        revision="moto-A17" />
+
+     <project
+        name="swiitch-OFF-Lab/packages_apps_Dolby_UI"
+        path="packages/apps/DolbyAtmos"
+        remote="github"
+        revision="aa" />
 
     <!-- VENDOR -->
     <project
