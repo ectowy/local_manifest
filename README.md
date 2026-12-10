@@ -1,6 +1,6 @@
 # Ectowyy Local Manifest
 
-Custom Android ROM local manifest maintained by Anshuman X.
+Custom Android ROM local manifest maintained by Ectowyy.
 
 ## Device Information
 
