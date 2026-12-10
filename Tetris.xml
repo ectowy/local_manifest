@@ -90,7 +90,7 @@
     <!-- ECTOWYY SIGNING KEYS -->
     <project
         name="ectowy/vendor_lineage-priv_keys"
-        path="vendor/lineage-priv/keys"
+        path="vendor/lineage-priv"
         remote="github"
         revision="main" />
 
