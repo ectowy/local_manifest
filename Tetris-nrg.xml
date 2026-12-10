@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- ====================================== -->
+    <!-- ECTOWYY LOCAL MANIFEST                 -->
+    <!-- Device: CMF Phone 1                    -->
+    <!-- Codename: Tetris                       -->
+    <!-- Maintainer: Ectowyy                    -->
+    <!-- ====================================== -->
+
+
+    <!-- DEVICE TREE -->
+    <project
+        name="ectowy/android_device_nothing_Tetris"
+        path="device/nothing/Tetris"
+        revision="lineage-24.0" />
+
+    <!-- INLINE KERNEL: LINUX 6.1 -->
+    <include name="manifests/snippets/kernel-6.1.xml" />
+
+    <remove-project name="kernel/common" />
+
+    <project
+        name="kernel/common"
+        path="kernel/platform/kernel-6.1/common"
+        revision="android14-6.1-2026-09"
+        remote="aosp"
+        clone-depth="1" />
+
+    <!-- NOTHING MT6878 KERNEL SOURCE -->
+    <project
+        name="lufrz/android_kernel_6.1_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878"
+        revision="lineage-24.0-tetris" />
+
+    <!-- MT6878 DEVICE MODULES -->
+    <project
+        name="lufrz/android_kernel_device_modules_6.1_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
+        revision="lineage-24.0-tetris" />
+
+    <!-- MT6878 KERNEL MODULES -->
+    <project
+        name="lufrz/android_kernel_modules_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
+        revision="lineage-24.0-tetris" />
+
+    <!-- MEDIATEK HARDWARE -->
+    <project
+        name="lufrz/android_hardware_mediatek"
+        path="hardware/mediatek"
+        revision="lineage-24.0" />
+
+    <!-- DOLBY -->
+    <project
+        name="samakshkambxj/hardware_dolby"
+        path="hardware/dolby"
+        revision="17" />
+
+    <!-- VENDOR -->
+    <project
+        name="lufrz/proprietary_vendor_nothing_Tetris"
+        path="vendor/nothing/Tetris"
+        revision="lineage-24.0" />
+
+    <!-- BCR -->
+    <project
+        name="crdroidandroid/android_vendor_bcr"
+        path="vendor/bcr"
+        revision="17.0" />
+
+    <!-- MEDIATEK SEPOLICY -->
+    <project
+        name="LineageOS/android_device_mediatek_sepolicy_vndr"
+        path="device/mediatek/sepolicy_vndr"
+        revision="lineage-24.0" />
+
+    <!-- ECTOWYY SIGNING KEYS -->
+    <project
+        name="ectowy/vendor_lineage-priv_keys"
+        path="vendor/lineage-priv"
+        revision="main" />
+
+</manifest>
+
