@@ -1,4 +1,4 @@
-# Anshuman X Local Manifest
+# Ectowyy Local Manifest
 
 Custom Android ROM local manifest maintained by Anshuman X.
 
