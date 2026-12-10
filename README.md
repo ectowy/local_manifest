@@ -19,7 +19,7 @@ Custom Android ROM local manifest maintained by Anshuman X.
 | proprietary_vendor_nothing_Tetris | vendor/nothing/Tetris |
 | vendor_bcr | vendor/bcr |
 | android_device_mediatek_sepolicy_vndr | device/mediatek/sepolicy_vndr |
-| vendor_lineage-priv_keys | vendor/lineage-priv/keys |
+| vendor_lineage-priv_keys | vendor/lineage-priv |
 
 ## Signing
 
