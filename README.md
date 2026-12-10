@@ -33,10 +33,7 @@ Keep production private signing keys secure.
 ## Usage
 
 mkdir -p .repo/local_manifests
-
-curl -L https://raw.githubusercontent.com/ectowy/local_manifest/main/Tetris.xml \
--o .repo/local_manifests/Tetris.xml
-
+touch Tetris.xml
 repo sync -c
 
 ## Credits
