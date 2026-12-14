@@ -70,7 +70,7 @@
         name="swiitch-OFF-Lab/packages_apps_DolbyUI"
         path="packages/apps/DolbyAtmos"
         remote="github"
-        revision="seventeen" />
+        revision="aa" />
 
     <!-- VENDOR -->
     <project
