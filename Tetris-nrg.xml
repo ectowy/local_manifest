@@ -58,9 +58,9 @@
         revision="moto-A17" />
 
      <project
-        name="PixelOS-AOSP/android_packages_apps_DolbyAtmos"
+        name="swiitch-OFF-Lab/packages_apps_DolbyUI"
         path="packages/apps/DolbyAtmos"
-        revision="seventeen" />
+        revision="aa" />
 
     <!-- VENDOR -->
     <project
