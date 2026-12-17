@@ -49,44 +49,11 @@ repo sync -c --force-sync --optimized-fetch --prune --no-clobber
 
 Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. The default branch targets in these manifests are `lineage-24.0`.
 
-## Automated setup
+## Run directly from GitHub
 
-Run the setup script from this repository:
+You do not need to clone this repository. Run the following commands from the Android source checkout directory.
 
-```bash
-./setup-tetris.sh /path/to/lineage-source
-```
-
-The script asks for the LineageOS branch:
-
-```text
-1) lineage-24.0
-2) lineage-23.2
-```
-
-It fetches the selected branch and copies only the matching `Tetris.xml` or `Tetris-nrg.xml` file into:
-
-```text
-/path/to/lineage-source/.repo/local_manifests/
-```
-
-The branch can also be selected without a prompt:
-
-```bash
-./setup-tetris.sh /path/to/lineage-source --24.0
-./setup-tetris.sh /path/to/lineage-source --23.2
-```
-
-Use `--nrg` for `Tetris-nrg.xml`, and `--sync` to run `repo sync` after copying the manifest:
-
-```bash
-./setup-tetris.sh /path/to/lineage-source --24.0 --nrg --sync
-./setup-tetris.sh /path/to/lineage-source --23.2 --sync
-```
-
-### Run directly from GitHub
-
-You do not need to clone this repository. Run the following commands from the Android source checkout directory:
+For `lineage-24.0`:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- --24.0
@@ -96,6 +63,12 @@ For `lineage-23.2`:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- --23.2
+```
+
+For `lineage-23.2` with the NRG manifest:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- --23.2 --nrg
 ```
 
 To use the NRG manifest and synchronize afterward:
