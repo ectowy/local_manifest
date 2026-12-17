@@ -51,6 +51,20 @@ repo sync -c --force-sync --optimized-fetch --prune --no-clobber
 
 Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. This `lineage-23.2` branch targets LineageOS 23.2, inline Linux 6.1 kernel sources, and the matching Tetris device, vendor and MediaTek repositories.
 
+## Automated setup
+
+From this repository, run:
+
+```bash
+./setup-tetris.sh /path/to/lineage-source
+```
+
+This copies `Tetris.xml` into `.repo/local_manifests/` and clones the lineage-23.2 device, inline kernel, Mediatek, Dolby, vendor and sepolicy repositories. Use `--nrg` to copy `Tetris-nrg.xml`, and `--sync` to run `repo sync` after cloning:
+
+```bash
+./setup-tetris.sh /path/to/lineage-source --nrg --sync
+```
+
 ## Credits
 
 - LineageOS
