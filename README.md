@@ -58,19 +58,19 @@ You do not need to clone this repository. Run the following commands from the An
 For `lineage-24.0`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- --24.0
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/848b7c4/setup-tetris.sh | bash -s -- --24.0
 ```
 
 For `lineage-23.2`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- --23.2
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/3343838/setup-tetris.sh | bash -s -- --23.2
 ```
 
 For `lineage-23.2` with the NRG manifest:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- --23.2 --nrg
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/3343838/setup-tetris.sh | bash -s -- --23.2 --nrg
 ```
 
 ## Credits
