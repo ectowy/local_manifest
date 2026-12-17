@@ -7,7 +7,7 @@ SYNC=0
 LINEAGE_BRANCH=""
 
 usage() {
-    echo "Usage: $0 [ANDROID_SOURCE_ROOT] [--24.0|--23.2] [--nrg] [--sync]"
+    echo "Usage: (run inside Android source root) $0 [--24.0|--23.2] [--nrg] [--sync]"
 }
 
 for arg in "$@"; do

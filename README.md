@@ -86,22 +86,22 @@ Use `--nrg` for `Tetris-nrg.xml`, and `--sync` to run `repo sync` after copying 
 
 ### Run directly from GitHub
 
-You do not need to clone this repository. Run the script directly and pass the Android source checkout path:
+You do not need to clone this repository. Run the following commands from the Android source checkout directory:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- /path/to/lineage-source --24.0
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- --24.0
 ```
 
 For `lineage-23.2`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- /path/to/lineage-source --23.2
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- --23.2
 ```
 
 To use the NRG manifest and synchronize afterward:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- /path/to/lineage-source --24.0 --nrg --sync
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- --24.0 --nrg --sync
 ```
 
 ## Credits
