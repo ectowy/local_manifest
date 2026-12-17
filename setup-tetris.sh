@@ -70,3 +70,30 @@ if [[ ! -s "$MANIFEST_DIR/$MANIFEST" ]]; then
     echo "ERROR: failed to download $MANIFEST for $LINEAGE_BRANCH" >&2
     exit 1
 fi
+
+KERNEL_SNIPPET_DIR="$ROOT/.repo/manifests/snippets"
+KERNEL_SNIPPET="$KERNEL_SNIPPET_DIR/kernel-6.1.xml"
+
+if [[ ! -f "$KERNEL_SNIPPET" ]]; then
+    mkdir -p "$KERNEL_SNIPPET_DIR"
+    if command -v curl >/dev/null 2>&1; then
+        curl -fL \
+            https://raw.githubusercontent.com/LineageOS/android/lineage-24.0/snippets/kernel-6.1.xml \
+            -o "$KERNEL_SNIPPET"
+    elif command -v wget >/dev/null 2>&1; then
+        wget -qO "$KERNEL_SNIPPET" \
+            https://raw.githubusercontent.com/LineageOS/android/lineage-24.0/snippets/kernel-6.1.xml
+    else
+        echo "ERROR: curl or wget is required" >&2
+        exit 1
+    fi
+
+    if [[ ! -s "$KERNEL_SNIPPET" ]]; then
+        echo "ERROR: failed to download $KERNEL_SNIPPET" >&2
+        exit 1
+    fi
+fi
+
+find "$MANIFEST_DIR" -maxdepth 1 -type f -name 'Tetris*.xml' ! -name "$MANIFEST" -delete
+
+echo "Installed $MANIFEST for $LINEAGE_BRANCH in $MANIFEST_DIR"
