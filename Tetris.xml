@@ -3,6 +3,7 @@
 
     <!-- ====================================== -->
     <!-- ECTOWYY LOCAL MANIFEST                 -->
+    <!-- LineageOS: lineage-23.2                -->
     <!-- Device: CMF Phone 1                    -->
     <!-- Codename: Tetris                       -->
     <!-- Maintainer: Ectowyy                    -->
@@ -21,7 +22,7 @@
         name="ectowy/android_device_nothing_Tetris"
         path="device/nothing/Tetris"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lineage-23.2" />
 
     <!-- INLINE KERNEL: LINUX 6.1 -->
     <include name="manifests/snippets/kernel-6.1.xml" />
@@ -58,19 +59,19 @@
 
     <!-- MEDIATEK HARDWARE -->
     <project
-        name="lufrz/android_hardware_mediatek"
+        name="zulhvoid/android_hardware_mediatek"
         path="hardware/mediatek"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lunaA16" />
 
     <!-- DOLBY -->
     <project
-        name="swiitch-OFF-Lab/hardware_dolby"
+        name="samakshkambxj/hardware_dolby"
         path="hardware/dolby"
         remote="github"
-        revision="moto-A17" />
+        revision="16" />
 
-     <project
+    <project
         name="swiitch-OFF-Lab/packages_apps_DolbyUI"
         path="packages/apps/DolbyAtmos"
         remote="github"
@@ -78,10 +79,10 @@
 
     <!-- VENDOR -->
     <project
-        name="lufrz/proprietary_vendor_nothing_Tetris"
+        name="zulhvoid/proprietary_vendor_nothing_Tetris"
         path="vendor/nothing/Tetris"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lunaA16" />
 
     <!-- BCR -->
     <project
@@ -95,7 +96,7 @@
         name="LineageOS/android_device_mediatek_sepolicy_vndr"
         path="device/mediatek/sepolicy_vndr"
         remote="github"
-        revision="lineage-24.0" />
+        revision="lineage-23.2" />
 
     <!-- ECTOWYY SIGNING KEYS -->
     <project

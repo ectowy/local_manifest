@@ -13,7 +13,9 @@ Custom Android ROM local manifest maintained by Ectowyy.
 | Repository | Path |
 |---|---|
 | android_device_nothing_Tetris | device/nothing/Tetris |
-| android_device_nothing_Tetris-kernel | device/nothing/Tetris-kernel |
+| android_kernel_6.1_nothing_mt6878 | kernel/platform/kernel-6.1/vendor/nothing/mt6878 |
+| android_kernel_device_modules_6.1_nothing_mt6878 | kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules |
+| android_kernel_modules_nothing_mt6878 | kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules |
 | android_hardware_mediatek | hardware/mediatek |
 | hardware_dolby | hardware/dolby |
 | proprietary_vendor_nothing_Tetris | vendor/nothing/Tetris |
@@ -47,7 +49,7 @@ cp Tetris-nrg.xml .repo/local_manifests/Tetris-nrg.xml
 repo sync -c --force-sync --optimized-fetch --prune --no-clobber
 ```
 
-Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. The default branch targets in these manifests are `lineage-24.0`.
+Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. This `lineage-23.2` branch targets LineageOS 23.2, inline Linux 6.1 kernel sources, and the matching Tetris device, vendor and MediaTek repositories.
 
 ## Credits
 
