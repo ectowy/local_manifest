@@ -71,12 +71,6 @@
         remote="github"
         revision="16" />
 
-    <project
-        name="swiitch-OFF-Lab/packages_apps_DolbyUI"
-        path="packages/apps/DolbyAtmos"
-        remote="github"
-        revision="aa" />
-
     <!-- VENDOR -->
     <project
         name="zulhvoid/proprietary_vendor_nothing_Tetris"
