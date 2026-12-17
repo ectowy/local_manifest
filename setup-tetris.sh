@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Direct setup: no local manifest clone is required.
+
 set -Eeuo pipefail
 
 ROOT="${PWD}"
