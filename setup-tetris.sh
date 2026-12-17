@@ -1,16 +1,23 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-ROOT="$PWD"
-MANIFEST="Tetris.xml"
+ROOT="${PWD}"
+NRG=0
 SYNC=0
+LINEAGE_BRANCH=""
+
+usage() {
+    echo "Usage: $0 [ANDROID_SOURCE_ROOT] [--24.0|--23.2] [--nrg] [--sync]"
+}
 
 for arg in "$@"; do
     case "$arg" in
-        --nrg) MANIFEST="Tetris-nrg.xml" ;;
+        --24.0) LINEAGE_BRANCH="lineage-24.0" ;;
+        --23.2) LINEAGE_BRANCH="lineage-23.2" ;;
+        --nrg) NRG=1 ;;
         --sync) SYNC=1 ;;
         --help|-h)
-            echo "Usage: $0 [ANDROID_SOURCE_ROOT] [--nrg] [--sync]"
+            usage
             exit 0
             ;;
         *)
@@ -27,35 +34,47 @@ if [[ ! -d "$ROOT/.repo" ]]; then
     exit 1
 fi
 
-clone_project() {
-    local url="$1"
-    local branch="$2"
-    local path="$ROOT/$3"
+if [[ -z "$LINEAGE_BRANCH" ]]; then
+    echo "Which LineageOS branch do you want to use?"
+    echo "  1) lineage-24.0"
+    echo "  2) lineage-23.2"
+    read -r -p "Select [1-2]: " choice
 
-    if [[ -d "$path/.git" ]]; then
-        echo "SKIP: $path already exists"
-        return
-    fi
+    case "$choice" in
+        1) LINEAGE_BRANCH="lineage-24.0" ;;
+        2) LINEAGE_BRANCH="lineage-23.2" ;;
+        *)
+            echo "ERROR: invalid selection" >&2
+            exit 1
+            ;;
+    esac
+fi
 
-    mkdir -p "$(dirname "$path")"
-    git clone --depth=1 --single-branch --branch "$branch" "$url" "$path"
-}
-
-mkdir -p "$ROOT/.repo/local_manifests"
 SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-cp "$SCRIPT_DIR/$MANIFEST" "$ROOT/.repo/local_manifests/$MANIFEST"
+MANIFEST="Tetris.xml"
+[[ "$NRG" == "1" ]] && MANIFEST="Tetris-nrg.xml"
 
-clone_project "https://github.com/ectowy/android_device_nothing_Tetris.git" "lineage-23.2" "device/nothing/Tetris"
-clone_project "https://github.com/lufrz/android_kernel_6.1_nothing_mt6878.git" "lineage-24.0-tetris" "kernel/platform/kernel-6.1/vendor/nothing/mt6878"
-clone_project "https://github.com/lufrz/android_kernel_device_modules_6.1_nothing_mt6878.git" "lineage-24.0-tetris" "kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
-clone_project "https://github.com/lufrz/android_kernel_modules_nothing_mt6878.git" "lineage-24.0-tetris" "kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
-clone_project "https://github.com/zulhvoid/android_hardware_mediatek.git" "lunaA16" "hardware/mediatek"
-clone_project "https://github.com/samakshkambxj/hardware_dolby.git" "16" "hardware/dolby"
-clone_project "https://github.com/zulhvoid/proprietary_vendor_nothing_Tetris.git" "lunaA16" "vendor/nothing/Tetris"
-clone_project "https://github.com/LineageOS/android_device_mediatek_sepolicy_vndr.git" "lineage-23.2" "device/mediatek/sepolicy_vndr"
+MANIFEST_DIR="$ROOT/.repo/local_manifests"
+mkdir -p "$MANIFEST_DIR"
+
+if [[ -d "$SCRIPT_DIR/.git" ]]; then
+    git -C "$SCRIPT_DIR" fetch origin "$LINEAGE_BRANCH"
+fi
+
+if git -C "$SCRIPT_DIR" cat-file -e "origin/$LINEAGE_BRANCH:$MANIFEST" 2>/dev/null; then
+    git -C "$SCRIPT_DIR" show "origin/$LINEAGE_BRANCH:$MANIFEST" > "$MANIFEST_DIR/$MANIFEST"
+elif git -C "$SCRIPT_DIR" cat-file -e "HEAD:$MANIFEST" 2>/dev/null && \
+     [[ "$(git -C "$SCRIPT_DIR" branch --show-current)" == "$LINEAGE_BRANCH" ]]; then
+    git -C "$SCRIPT_DIR" show "HEAD:$MANIFEST" > "$MANIFEST_DIR/$MANIFEST"
+else
+    echo "ERROR: $MANIFEST not found on $LINEAGE_BRANCH" >&2
+    exit 1
+fi
+
+find "$MANIFEST_DIR" -maxdepth 1 -type f -name 'Tetris*.xml' ! -name "$MANIFEST" -delete
 
 if [[ "$SYNC" == "1" ]]; then
     (cd "$ROOT" && repo sync -c --force-sync --optimized-fetch --prune --no-clobber)
 fi
 
-echo "Tetris lineage-23.2 projects and $MANIFEST are ready in $ROOT"
+echo "Installed $MANIFEST for $LINEAGE_BRANCH in $MANIFEST_DIR"
