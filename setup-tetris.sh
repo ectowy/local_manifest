@@ -50,24 +50,24 @@ if [[ -z "$LINEAGE_BRANCH" ]]; then
     esac
 fi
 
-SCRIPT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 MANIFEST="Tetris.xml"
 [[ "$NRG" == "1" ]] && MANIFEST="Tetris-nrg.xml"
 
 MANIFEST_DIR="$ROOT/.repo/local_manifests"
 mkdir -p "$MANIFEST_DIR"
 
-if [[ -d "$SCRIPT_DIR/.git" ]]; then
-    git -C "$SCRIPT_DIR" fetch origin "$LINEAGE_BRANCH"
+RAW_URL="https://raw.githubusercontent.com/ectowy/local_manifest/$LINEAGE_BRANCH/$MANIFEST"
+if command -v curl >/dev/null 2>&1; then
+    curl -fsSL "$RAW_URL" -o "$MANIFEST_DIR/$MANIFEST"
+elif command -v wget >/dev/null 2>&1; then
+    wget -qO "$MANIFEST_DIR/$MANIFEST" "$RAW_URL"
+else
+    echo "ERROR: curl or wget is required" >&2
+    exit 1
 fi
 
-if git -C "$SCRIPT_DIR" cat-file -e "origin/$LINEAGE_BRANCH:$MANIFEST" 2>/dev/null; then
-    git -C "$SCRIPT_DIR" show "origin/$LINEAGE_BRANCH:$MANIFEST" > "$MANIFEST_DIR/$MANIFEST"
-elif git -C "$SCRIPT_DIR" cat-file -e "HEAD:$MANIFEST" 2>/dev/null && \
-     [[ "$(git -C "$SCRIPT_DIR" branch --show-current)" == "$LINEAGE_BRANCH" ]]; then
-    git -C "$SCRIPT_DIR" show "HEAD:$MANIFEST" > "$MANIFEST_DIR/$MANIFEST"
-else
-    echo "ERROR: $MANIFEST not found on $LINEAGE_BRANCH" >&2
+if [[ ! -s "$MANIFEST_DIR/$MANIFEST" ]]; then
+    echo "ERROR: failed to download $MANIFEST for $LINEAGE_BRANCH" >&2
     exit 1
 fi
 
