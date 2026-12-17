@@ -32,13 +32,22 @@ Keep production private signing keys secure.
 
 ## Usage
 
+Inside a prepared LineageOS source checkout:
+
+```bash
 mkdir -p .repo/local_manifests
+cp Tetris.xml .repo/local_manifests/Tetris.xml
+repo sync -c --force-sync --optimized-fetch --prune --no-clobber
+```
 
-cd .repo/local_manifests
+For the NRG variant:
 
-touch Tetris.xml
+```bash
+cp Tetris-nrg.xml .repo/local_manifests/Tetris-nrg.xml
+repo sync -c --force-sync --optimized-fetch --prune --no-clobber
+```
 
-repo sync -c
+Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. The default branch targets in these manifests are `lineage-24.0`.
 
 ## Credits
 

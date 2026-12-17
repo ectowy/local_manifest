@@ -12,6 +12,10 @@
         name="github"
         fetch="https://github.com/" />
 
+    <remote
+        name="aosp"
+        fetch="https://android.googlesource.com/" />
+
     <!-- DEVICE TREE -->
     <project
         name="ectowy/android_device_nothing_Tetris"

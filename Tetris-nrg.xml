@@ -13,7 +13,8 @@
     <project
         name="ectowy/android_device_nothing_Tetris"
         path="device/nothing/Tetris"
-        revision="lineage-24.0" />
+        revision="lineage-24.0"
+        remote="github" />
 
     <!-- INLINE KERNEL: LINUX 6.1 -->
     <include name="manifests/snippets/kernel-6.1.xml" />
@@ -31,60 +32,77 @@
     <project
         name="lufrz/android_kernel_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878"
-        revision="lineage-24.0-tetris" />
+        revision="lineage-24.0-tetris"
+        remote="github" />
 
     <!-- MT6878 DEVICE MODULES -->
     <project
         name="lufrz/android_kernel_device_modules_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
-        revision="lineage-24.0-tetris" />
+        revision="lineage-24.0-tetris"
+        remote="github" />
 
     <!-- MT6878 KERNEL MODULES -->
     <project
         name="lufrz/android_kernel_modules_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
-        revision="lineage-24.0-tetris" />
+        revision="lineage-24.0-tetris"
+        remote="github" />
 
     <!-- MEDIATEK HARDWARE -->
     <project
         name="lufrz/android_hardware_mediatek"
         path="hardware/mediatek"
-        revision="lineage-24.0" />
+        revision="lineage-24.0"
+        remote="github" />
 
     <!-- DOLBY -->
     <project
         name="swiitch-OFF-Lab/hardware_dolby"
         path="hardware/dolby"
-        revision="moto-A17" />
+        revision="moto-A17"
+        remote="github" />
 
-     <project
+    <project
         name="swiitch-OFF-Lab/packages_apps_DolbyUI"
         path="packages/apps/DolbyAtmos"
-        revision="aa" />
+        revision="aa"
+        remote="github" />
 
     <!-- VENDOR -->
     <project
         name="lufrz/proprietary_vendor_nothing_Tetris"
         path="vendor/nothing/Tetris"
-        revision="lineage-24.0" />
+        revision="lineage-24.0"
+        remote="github" />
 
     <!-- BCR -->
     <project
         name="crdroidandroid/android_vendor_bcr"
         path="vendor/bcr"
-        revision="17.0" />
+        revision="17.0"
+        remote="github" />
 
     <!-- MEDIATEK SEPOLICY -->
     <project
         name="LineageOS/android_device_mediatek_sepolicy_vndr"
         path="device/mediatek/sepolicy_vndr"
-        revision="lineage-24.0" />
+        revision="lineage-24.0"
+        remote="github" />
 
     <!-- ECTOWYY SIGNING KEYS -->
     <project
         name="ectowy/vendor_lineage-priv_keys"
         path="vendor/lineage-priv/keys"
-        revision="main" />
+        revision="main"
+        remote="github" />
 
+    <remote
+        name="github"
+        fetch="https://github.com/" />
+
+    <remote
+        name="aosp"
+        fetch="https://android.googlesource.com/" />
 </manifest>
 
