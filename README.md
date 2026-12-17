@@ -39,14 +39,13 @@ Inside a prepared LineageOS source checkout:
 ```bash
 mkdir -p .repo/local_manifests
 cp Tetris.xml .repo/local_manifests/Tetris.xml
-repo sync -c --force-sync --optimized-fetch --prune --no-clobber
 ```
 
 For the NRG variant:
 
 ```bash
+mkdir -p .repo/local_manifests
 cp Tetris-nrg.xml .repo/local_manifests/Tetris-nrg.xml
-repo sync -c --force-sync --optimized-fetch --prune --no-clobber
 ```
 
 Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. This `lineage-23.2` branch targets LineageOS 23.2, inline Linux 6.1 kernel sources, and the matching Tetris device, vendor and MediaTek repositories.
