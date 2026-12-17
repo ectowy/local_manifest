@@ -5,11 +5,10 @@ set -Eeuo pipefail
 
 ROOT="${PWD}"
 NRG=0
-SYNC=0
 LINEAGE_BRANCH=""
 
 usage() {
-    echo "Usage: (run inside Android source root) $0 [--24.0|--23.2] [--nrg] [--sync]"
+    echo "Usage: (run inside Android source root) $0 [--24.0|--23.2] [--nrg]"
 }
 
 for arg in "$@"; do
@@ -17,7 +16,6 @@ for arg in "$@"; do
         --24.0) LINEAGE_BRANCH="lineage-24.0" ;;
         --23.2) LINEAGE_BRANCH="lineage-23.2" ;;
         --nrg) NRG=1 ;;
-        --sync) SYNC=1 ;;
         --help|-h)
             usage
             exit 0
@@ -72,11 +70,3 @@ if [[ ! -s "$MANIFEST_DIR/$MANIFEST" ]]; then
     echo "ERROR: failed to download $MANIFEST for $LINEAGE_BRANCH" >&2
     exit 1
 fi
-
-find "$MANIFEST_DIR" -maxdepth 1 -type f -name 'Tetris*.xml' ! -name "$MANIFEST" -delete
-
-if [[ "$SYNC" == "1" ]]; then
-    (cd "$ROOT" && repo sync -c --force-sync --optimized-fetch --prune --no-clobber)
-fi
-
-echo "Installed $MANIFEST for $LINEAGE_BRANCH in $MANIFEST_DIR"

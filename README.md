@@ -73,12 +73,6 @@ For `lineage-23.2` with the NRG manifest:
 curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/6c3f0ad/setup-tetris.sh | bash -s -- --23.2 --nrg
 ```
 
-To use the NRG manifest and synchronize afterward:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/2a5d456/setup-tetris.sh | bash -s -- --24.0 --nrg --sync
-```
-
 ## Credits
 
 - LineageOS
