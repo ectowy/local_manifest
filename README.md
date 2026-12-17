@@ -58,6 +58,12 @@ For `lineage-24.0`:
 curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/lineage-24.0/setup-tetris.sh | bash -s -- --24.0
 ```
 
+For `lineage-24.0` with the NRG manifest:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ectowy/local_manifest/lineage-24.0/setup-tetris.sh | bash -s -- --24.0 --nrg
+```
+
 For `lineage-23.2`:
 
 ```bash
