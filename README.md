@@ -49,6 +49,41 @@ repo sync -c --force-sync --optimized-fetch --prune --no-clobber
 
 Do not enable both manifest variants in the same checkout unless they are intentionally intended to describe identical project overlays. The default branch targets in these manifests are `lineage-24.0`.
 
+## Automated setup
+
+Run the setup script from this repository:
+
+```bash
+./setup-tetris.sh /path/to/lineage-source
+```
+
+The script asks for the LineageOS branch:
+
+```text
+1) lineage-24.0
+2) lineage-23.2
+```
+
+It fetches the selected branch and copies only the matching `Tetris.xml` or `Tetris-nrg.xml` file into:
+
+```text
+/path/to/lineage-source/.repo/local_manifests/
+```
+
+The branch can also be selected without a prompt:
+
+```bash
+./setup-tetris.sh /path/to/lineage-source --24.0
+./setup-tetris.sh /path/to/lineage-source --23.2
+```
+
+Use `--nrg` for `Tetris-nrg.xml`, and `--sync` to run `repo sync` after copying the manifest:
+
+```bash
+./setup-tetris.sh /path/to/lineage-source --24.0 --nrg --sync
+./setup-tetris.sh /path/to/lineage-source --23.2 --sync
+```
+
 ## Credits
 
 - LineageOS
