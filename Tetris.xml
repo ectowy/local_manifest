@@ -80,10 +80,15 @@
     <!-- ============================= -->
     <!-- Dolby Atmos -->
     <project
-        name="samakshkambxj/hardware_dolby"
+        name="swiitch-OFF-Lab/hardware_dolby"
         path="hardware/dolby"
-        remote="github"
-        revision="16" />
+        revision="Dolby-Vision-2.0" />
+    
+    <project
+        name="ectowy/packages_apps_LunarisDolby"
+        path="packages/apps/LunarisDolby"
+        revision="main" />
+    
 
     <!-- Release Signing Keys -->
     <project
