@@ -66,14 +66,9 @@
     <!-- ============================= -->
     <!-- Dolby Atmos -->
     <project
-        name="swiitch-OFF-Lab/hardware_dolby"
+        name="zer0static/hardware_dolby"
         path="hardware/dolby"
-        revision="Dolby-Vision-2.0" />
-    
-    <project
-        name="swiitch-OFF-Lab/packages_apps_DolbyUI"
-        path="packages/apps/DolbyAtmos"
-        revision="aa" />
+        revision="16" />
     
     <!-- Release Signing Keys -->
     <project
