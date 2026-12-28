@@ -71,7 +71,7 @@
 
     <project
         name="ectowy/packages_apps_LunarisDolby"
-        path="packages/apps/DolbyAtmos"
+        path="packages/apps/LunarisDolby"
         revision="main" />
 
     <!-- Basic Call Recorder (BCR) -->
