@@ -87,7 +87,7 @@
 
     <project
         name="ectowy/packages_apps_LunarisDolby"
-        path="packages/apps/DolbyAtmos"
+        path="packages/apps/LunarisDolby"
         remote="github"
         revision="main" />
 
