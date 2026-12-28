@@ -86,10 +86,10 @@
         revision="moto-A17" />
 
     <project
-        name="swiitch-OFF-Lab/packages_apps_DolbyUI"
+        name="ectowy/packages_apps_LunarisDolby"
         path="packages/apps/DolbyAtmos"
         remote="github"
-        revision="aa" />
+        revision="main" />
 
     <!-- Basic Call Recorder (BCR) -->
     <project
