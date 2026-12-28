@@ -9,7 +9,7 @@ Local manifest and setup configuration for building custom ROMs for **CMF Phone 
 | Variant | Codename | Manifest File | Description |
 | :--- | :--- | :--- | :--- |
 | **Standard** | `tetris` | `Tetris.xml` | Standard configuration with GitHub remotes |
-| **NRG Variant** | `tetris` | `Tetris-nrg.xml` | Local-only configuration (**No GitHub remote** — generally recommended for **LineageOS-based ROMs**) |
+| **NRG Variant** | `tetris` | `Tetris-nrg.xml` | Local-only configuration (**No GitHub remote** — generally used for **LineageOS-based ROMs**) |
 
 * **Supported Branches:** `lineage-24.0`, `lineage-23.2`
 * **Repository:** [ectowy/local_manifest](https://github.com/ectowy/local_manifest)
