@@ -86,10 +86,10 @@
         revision="Dolby-Vision-2.0" />
     
     <project
-        name="ectowy/packages_apps_LunarisDolby"
-        path="packages/apps/LunarisDolby"
+        name="swiitch-OFF-Lab/packages_apps_DolbyUI"
+        path="packages/apps/DolbyAtmos"
         remote="github"
-        revision="main" />
+        revision="aa" />
     
 
     <!-- Release Signing Keys -->
