@@ -15,7 +15,7 @@
         revision="lineage-24.0" />
 
     <project
-        name="lufrz/proprietary_vendor_nothing_Tetris"
+        name="ectowy/proprietary_vendor_nothing_Tetris"
         path="vendor/nothing/Tetris"
         revision="lineage-24.0" />
 
@@ -33,17 +33,17 @@
         clone-depth="1" />
 
     <project
-        name="lufrz/android_kernel_6.1_nothing_mt6878"
+        name="ectowy/android_kernel_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878"
         revision="lineage-24.0-tetris" />
 
     <project
-        name="lufrz/android_kernel_device_modules_6.1_nothing_mt6878"
+        name="ectowy/android_kernel_device_modules_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
         revision="lineage-24.0-tetris" />
 
     <project
-        name="lufrz/android_kernel_modules_nothing_mt6878"
+        name="ectowy/android_kernel_modules_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
         revision="lineage-24.0-tetris" />
 
@@ -51,7 +51,7 @@
     <!--  3. HARDWARE, HAL & SEPOLICY  -->
     <!-- ============================= -->
     <project
-        name="lufrz/android_hardware_mediatek"
+        name="ectowy/android_hardware_mediatek"
         path="hardware/mediatek"
         revision="lineage-24.0" />
 
