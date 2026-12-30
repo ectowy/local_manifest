@@ -80,7 +80,7 @@
     <!-- ============================= -->
     <!-- Dolby Atmos -->
     <project
-        name="zer0static/hardware_dolby"
+        name="ectowy/hardware_dolby"
         path="hardware/dolby"
         remote="github"
         revision="16" />
