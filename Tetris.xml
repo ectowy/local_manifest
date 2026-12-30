@@ -24,10 +24,10 @@
         revision="lineage-23.2" />
 
     <project
-        name="zulhvoid/proprietary_vendor_nothing_Tetris"
+        name="ectowy/proprietary_vendor_nothing_Tetris"
         path="vendor/nothing/Tetris"
         remote="github"
-        revision="lunaA16" />
+        revision="lineage-23.2" />
 
     <!-- ============================= -->
     <!--  2. INLINE KERNEL (GKI 6.1)   -->
@@ -43,19 +43,19 @@
         clone-depth="1" />
 
     <project
-        name="lufrz/android_kernel_6.1_nothing_mt6878"
+        name="ectowy/android_kernel_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878"
         remote="github"
         revision="lineage-24.0-tetris" />
 
     <project
-        name="lufrz/android_kernel_device_modules_6.1_nothing_mt6878"
+        name="ectowy/android_kernel_device_modules_6.1_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
         remote="github"
         revision="lineage-24.0-tetris" />
 
     <project
-        name="lufrz/android_kernel_modules_nothing_mt6878"
+        name="ectowy/android_kernel_modules_nothing_mt6878"
         path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
         remote="github"
         revision="lineage-24.0-tetris" />
@@ -64,10 +64,10 @@
     <!--  3. HARDWARE, HAL & SEPOLICY  -->
     <!-- ============================= -->
     <project
-        name="zulhvoid/android_hardware_mediatek"
+        name="ectowy/android_hardware_mediatek"
         path="hardware/mediatek"
         remote="github"
-        revision="lunaA16" />
+        revision="lineage-23.2" />
 
     <project
         name="LineageOS/android_device_mediatek_sepolicy_vndr"
